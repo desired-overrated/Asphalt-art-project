@@ -1,0 +1,102 @@
+import org.code.neighborhood.*;
+
+public class outline extends PainterPlus{
+
+  /* moves the first painter
+*/
+public void start(){
+    move();
+    move();
+    move();
+    move();
+    move();
+    turnRight();
+    move();
+    turnLeft();
+  }
+
+  /* paints the outline of the watermelon
+  */
+  public void outline(String color){
+    paint(color);
+    move();
+    paint(color);
+    move();
+    turnRight();
+    move();
+    paint(color);
+    move();
+    paint(color);
+    move();
+    turnLeft();
+    move();
+    paint(color);
+    turnRight();
+    move();
+    paint(color);
+    move();
+    turnLeft();
+    move();
+    paint(color);
+    move();
+    turnRight();
+    move();
+    paint(color);
+    move();
+    paint(color);
+    move();
+    turnRight();
+    move();
+    paint(color);
+    move();
+    paint(color);
+    turnLeft();
+    move();
+    turnRight();
+    move();
+    paint(color);
+    move();
+    paint(color);
+    move();
+    paint(color);
+    move();
+    paint(color);
+    turnRight();
+    move();
+    turnLeft();
+    move();
+    paint(color);
+    move();
+    paint(color);
+    move();
+    turnRight();
+    move();
+    paint(color);
+    move();
+    paint(color);
+    move();
+    turnRight();
+    move();
+    paint(color);
+    move();
+    turnLeft();
+    move();
+    paint(color);
+    move();
+    paint(color);
+    move();
+    turnRight();
+    move();
+    turnLeft();
+    paint(color);
+    move();
+    paint(color);
+    move();
+    move();
+    turnLeft();
+    move();
+    move();
+    move();
+    move();
+  } 
+}
